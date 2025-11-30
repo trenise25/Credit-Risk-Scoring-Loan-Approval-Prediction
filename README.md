@@ -55,6 +55,7 @@ Feature Importance
 
 📊 Visualizations
 The project generates:
+
 ROC Curve
 Shows model’s ability to separate default vs non-default cases.
 <img width="800" height="600" alt="roc_curve" src="https://github.com/user-attachments/assets/03bf9efd-5b84-454d-a990-93af8ade2fd0" />
@@ -74,7 +75,7 @@ python src/data_generator.py
 3. Train the Model
 python src/train.py
 4. Run Inference (single applicant prediction)
-python src/inference.py ( income 50000 , credit_score 700 , loan_amount 15000 , loan_term 36 ,employment_years 5)
+python src/inference.py ( income = 50000 , credit_score = 700 , loan_amount= 15000 , loan_term= 36 ,employment_years= 5)
 5. Export Dashboard Files
 python src/dashboard_export.py
 
