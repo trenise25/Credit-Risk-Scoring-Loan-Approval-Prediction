@@ -1,0 +1,7 @@
+Feature,Importance
+RiskScore,0.99357486
+LoanAmount,0.0016885225
+Income,0.0015061069
+CreditScore,0.0010975951
+EmploymentYears,0.0010664919
+LoanTerm,0.0010664721
