@@ -85,3 +85,9 @@ Improves decision-making via probability-based scoring
 Reduces default risk and underwriting time
 Provides transparency through feature importance
 Enables BI dashboards for portfolio monitoring
+
+## Screenshots 
+### 1. Tableau Dashboard Analysis
+<img width="1031" height="741" alt="image" src="https://github.com/user-attachments/assets/984dc13e-0dc3-40fd-bb67-e73766869f71" />
+
+
